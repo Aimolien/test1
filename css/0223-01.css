@@ -1,0 +1,14 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+JP&family=Noto+Sans+TC:wght@100..900&display=swap');
+body{
+    font-family: "Noto Sans TC", sans-serif;
+}
+:root{
+    --mycolor01:aqua;
+    --mycolor02:#990d99;
+    --mycolor03:#cec0c0;
+    --mycolor04:#FFFFFF;
+    --mycolor05:#4284cf;
+    --mycolor06:#d4c6c6;
+    --mycolor07:#13539c;
+    --mycolor08:#063468;
+}
